@@ -4,6 +4,7 @@
 # evidence/selftest-setup-sh-20261127.log（该日志不进 MANIFEST，见 README）。
 set -euo pipefail
 cd "$(dirname "$0")"
+mkdir -p .tmp-pip
 export TMPDIR="$PWD/.tmp-pip"  # 本机 /tmp 为 512M tmpfs 且已满，pip 不用 /tmp
 if [ ! -x .venv/bin/python ]; then
   python3 -m venv .venv
