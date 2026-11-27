@@ -1,0 +1,7 @@
+A phase (original): exit=0
+14 passed in 0.35s
+B phase M1-no-retry: exit=1 (2 failed in 0.09s)
+B phase M2-cancelled-gets-reminder: exit=1 (2 failed in 0.09s)
+C phase: original files SHA256 unchanged
+C phase (original again): exit=0
+MUTATION CHECK: PASS
